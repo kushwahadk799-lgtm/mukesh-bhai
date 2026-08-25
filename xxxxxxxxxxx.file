@@ -90,8 +90,7 @@ PS C:\Users\user\Desktop\git\mritunhaybhaika-swag> pwd
 
 ----                                          
 C:\Users\user\Desktop\git\mritunhaybhaika-swag
-mukeshhhh
-mukesh 
+
 PS C:\Users\user\Desktop\git\mritunhaybhaika-swag> cd..
 PS C:\Users\user\Desktop\git> git clone https://github.com/kushwahadk799-lgtm/mukesh-bhai.git  Cloning into 'mukesh-bhai'...
 remote: Enumerating objects: 3, done.
