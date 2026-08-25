@@ -1,0 +1,102 @@
+PS C:\Users\user\Desktop\git> git clone https://github.com/kushwahadk799-lgtm/my-git-project.git
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+fatal: not a git repository (or any of the parent directories): .git
+PS C:\Users\user\Desktop\git> cd .\my-git-project\
+PS C:\Users\user\Desktop\git\my-git-project> bit branch
+bit : The term 'bit' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that the 
+At line:1 char:1
++ bit branch
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (bit:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\user\Desktop\git\my-git-project> git branch                                          
+* main        
+PS C:\Users\user\Desktop\git\my-git-project> git add .
+PS C:\Users\user\Desktop\git\my-git-project> git commit -m "mmmmmm"
+[main 6f083c8] mmmmmm
+ 1 file changed, 35 insertions(+)
+ create mode 100644 txt.file
+PS C:\Users\user\Desktop\git\my-git-project> git status            
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+PS C:\Users\user\Desktop\git\my-git-project> git push     
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Writing objects: 100% (3/3), 646 bytes | 80.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+   8abc895..6f083c8  main -> main
+PS C:\Users\user\Desktop\git\my-git-project> git checkout -b feature
+Switched to a new branch 'feature'
+PS C:\Users\user\Desktop\git\my-git-project> git branch             
+* feature
+  main
+PS C:\Users\user\Desktop\git\my-git-project> git  add txt.file
+PS C:\Users\user\Desktop\git\my-git-project> git add txt.file 
+[feature 572b95d] gggggggggg
+ 1 file changed, 1 deletion(-)
+PS C:\Users\user\Desktop\git\my-git-project> git push 
+fatal: The current branch feature has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+PS C:\Users\user\Desktop\git\my-git-project> git push --set-upstream origin feature
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 309 bytes | 38.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature' on GitHub by visiting:
+remote:      https://github.com/kushwahadk799-lgtm/my-git-project/pull/new/feature
+remote: 
+To https://github.com/kushwahadk799-lgtm/my-git-project.git
+branch 'feature' set up to track 'origin/feature'.
+PS C:\Users\user\Desktop\git\my-git-project> pww
+pww : The term 'pww' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that the 
+path is correct and try again.
+At line:1 char:1
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\user\Desktop\git\my-git-project> pwd
+
+Path                                    
+C:\Users\user\Desktop\git\my-git-project
+PS C:\Users\user\Desktop\git\my-git-project> cd..
+PS C:\Users\user\Desktop\git> git clone https://github.com/kushwahadk799-lgtm/mritunhaybhaika-swag.git
+Cloning into 'mritunhaybhaika-swag'...
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+PS C:\Users\user\Desktop\git> git add .  
+fatal: not a git repository (or any of the parent directories): .git
+PS C:\Users\user\Desktop\git> cd .\mritunhaybhaika-swag\
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\user\Desktop\git\mritunhaybhaika-swag> pwd  
+
+----                                          
+C:\Users\user\Desktop\git\mritunhaybhaika-swag
+mukeshhhh
+mukesh 
+PS C:\Users\user\Desktop\git\mritunhaybhaika-swag> cd..
+PS C:\Users\user\Desktop\git> git clone https://github.com/kushwahadk799-lgtm/mukesh-bhai.git  Cloning into 'mukesh-bhai'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+PS C:\Users\user\Desktop\git> cd .\mukesh-bhai\
+PS C:\Users\user\Desktop\git\mukesh-bhai>      
